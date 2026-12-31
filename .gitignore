@@ -1,0 +1,9 @@
+# Code-only repository: default-deny experimental artifacts and local files.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/score_grid.py
+!/test_score_grid.py
+!/replay/
+!/replay/*.py
